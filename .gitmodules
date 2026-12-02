@@ -1,0 +1,3 @@
+[submodule "ft_transcendence"]
+	path = ft_transcendence
+	url = git@github.com:abdo-sebban/incident-lifecycle-manager.git
